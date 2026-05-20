@@ -1,7 +1,20 @@
 # 🫁 Deep Learning Integrador — From Perceptron to CNN
 ### Medical Image Classification · Chest X-Ray Pneumonia Detection
 
-> **Course:** Deep Learning — Weeks 1–7 | **Framework:** PyTorch | **Dataset:** Chest X-Ray Pneumonia (Kaggle, CC BY 4.0)
+> **Course:** Introduction to Deep Learning - NRC 18522 - Weeks 1–7 | **Framework:** PyTorch | **Dataset:** Chest X-Ray Pneumonia (Kaggle, CC BY 4.0)
+
+---
+
+## Group Members
+
+| Student Code | Full Name |
+|---|---|
+| U202210644 | Anaya Vadillo, Nathaly Eliane |
+| U202220990 | Figueroa Larragán, Marsi Valeria |
+| U20221E167 | Quino Neff, Liam Mikael |
+| U202115571 | Rodriguez Matos, Loana Colleen |
+
+**Professor:** Jairo Pinedo Taquía
 
 ---
 
