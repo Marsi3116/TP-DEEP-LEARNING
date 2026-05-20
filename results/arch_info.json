@@ -1,0 +1,28 @@
+{
+  "Logistic Regression": {
+    "type": "logreg",
+    "input_dim": 4096
+  },
+  "MLP + Regularization": {
+    "type": "mlp",
+    "input_dim": 4096,
+    "hidden": [
+      512,
+      256
+    ],
+    "dropout": 0.5
+  },
+  "CNN from Scratch": {
+    "type": "cnn",
+    "blocks": [
+      32,
+      64,
+      128
+    ],
+    "img_size": 64
+  },
+  "ResNet-18 Transfer": {
+    "type": "resnet18",
+    "img_size": 224
+  }
+}
