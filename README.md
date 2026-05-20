@@ -57,6 +57,7 @@ deep-learning-integrador/
 ├── deep_learning_integrador.ipynb   ← Main deliverable (run this)
 ├── setup_env.py                     ← Run this ONCE before the notebook
 ├── requirements.txt                 ← Reference only (setup_env.py handles installs)
+├── informe.pdf                      ← In-depth report of the project
 ├── README.md                        ← You are here
 ├── .gitignore                       ← Git ignore rules
 │
